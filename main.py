@@ -21,7 +21,7 @@ app.add_middleware(
 
 # NOTA: Para despliegue, utilice la variable de entorno MONGO_URI:
 client = MongoClient(os.environ["MONGO_URI"])
-db= client["parranderos"]
+db= client["ISIS2304J07202610"]
 
 
 
